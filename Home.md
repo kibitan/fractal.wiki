@@ -4,3 +4,5 @@ referral links
  * モジュラモノリスにおけるトランザクション設計の考え方 / transaction design on modular monolith - Speaker Deck https://speakerdeck.com/nazonohito51/transaction-design-on-modular-monolith
  * BASE大規模リアーキテクチャリング / base_rearchitecturing - Speaker Deck https://speakerdeck.com/nazonohito51/base-rearchitecturing?slide=48
 <img width="1132" alt="image" src="https://github.com/kibitan/fractal/assets/620884/0dc0b1e9-aab6-4261-a95b-f508e755896d">
+
+ * 社会問題は、マトリョーシカのような入れ子構造になっている。 | Wasei Salon（ワセイサロン） https://wasei.salon/blogs/66f9495e5291
